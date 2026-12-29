@@ -1,0 +1,10 @@
+{
+  "name": "Plan.ev Study Command Center",
+  "short_name": "Plan.ev",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B132B",
+  "theme_color": "#0B132B",
+  "description": "Personal study tracker and planner"
+}
